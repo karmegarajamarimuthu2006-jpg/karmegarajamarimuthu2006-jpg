@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="github-banner.png" width="100%" alt="M. Karmegaraja - AI Engineer Banner">
+</div>
+
+<br>
+
 # 👋 Hi, I'm M. Karmegaraja
 
 ### 🐍 Python Developer | 🤖 Aspiring AI Engineer
