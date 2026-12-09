@@ -229,6 +229,11 @@ K.R. College of Arts and Science, Kovilpatti
 </p>
 
 ---
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=karmegarajamarimuthu2006-jpg&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
+</p>
 
 <p align="center">
   💡 Open to learning, collaboration and opportunities in Python Development and AI Engineering.
@@ -236,6 +241,11 @@ K.R. College of Arts and Science, Kovilpatti
 
 <p align="center">
   **Code • Learn • Innovate • Grow**
+</p>
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karmegarajamarimuthu2006-jpg&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
 ## 💡 My Philosophy
