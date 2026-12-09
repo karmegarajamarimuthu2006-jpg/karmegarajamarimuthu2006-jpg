@@ -245,9 +245,8 @@ K.R. College of Arts and Science, Kovilpatti
 ## 📈 GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karmegarajamarimuthu2006-jpg&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
+  <img src="https://ghchart.rshah.org/409ba5/karmegarajamarimuthu2006-jpg" width="100%" alt="GitHub Contributions"/>
 </p>
-
 ## 💡 My Philosophy
 
 *Learn Continuously. Build Practically. Innovate with AI.*
