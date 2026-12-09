@@ -90,6 +90,42 @@ My goal is to combine my Python development foundation with AI technologies to b
 - Gemini
 
 ---
+## 🚀 Featured Projects
+
+### 1. Customer Feedback Intelligence Pipeline
+**Python | NLP | RoBERTa | MiniLM | K-Means | MySQL | SQLAlchemy | Plotly**
+
+- Developed a customer feedback analytics application to process bulk CSV reviews and mobile feedback.
+- Implemented RoBERTa-based sentiment analysis and MiniLM embeddings.
+- Applied K-Means clustering to identify recurring customer feedback topics.
+- Built a manual-review queue for low-confidence and rating-mismatched predictions.
+- Designed interactive dashboards for customer feedback analysis.
+
+🔗 **Source Code:** [View Repository](https://github.com/karmegarajamarimuthu2006-jpg/CustomerReviewAnalysis-)
+
+---
+
+### 2. Exam Hall Management System
+**PHP | MySQL | HTML | CSS | JavaScript**
+
+- Developed an exam hall management application.
+- Implemented student lookup and examination hall allocation.
+- Designed administrative and staff management functionalities.
+- Worked on database management and allocation logic.
+
+🔗 **Source Code:** [View Repository](https://github.com/karmegarajamarimuthu2006-jpg/Examhall)
+
+### 3. Student Academic Profile Management System
+**Python | Django | HTML | CSS | JavaScript | MySQL**
+
+- Developed a web-based system to manage student academic information.
+- Implemented student profile management and database operations.
+- Designed user-friendly interfaces for academic data management.
+
+🔗 **Source Code:** [uploaded soon)
+
+---
+
 
 
 ## 🤖 My AI Engineering Journey
