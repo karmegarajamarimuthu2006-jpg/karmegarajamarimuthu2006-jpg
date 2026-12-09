@@ -242,10 +242,10 @@ K.R. College of Arts and Science, Kovilpatti
 <p align="center">
   **Code • Learn • Innovate • Grow**
 </p>
-## 📈 Contribution Activity
+## 📈 GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karmegarajamarimuthu2006-jpg&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karmegarajamarimuthu2006-jpg&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
 </p>
 
 ## 💡 My Philosophy
