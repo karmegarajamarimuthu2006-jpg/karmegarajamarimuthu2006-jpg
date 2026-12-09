@@ -214,15 +214,29 @@ K.R. College of Arts and Science, Kovilpatti
 
 ---
 
-## 🌐 Connect With Me
+## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/karmega-raja-10aa86338)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome)](https://karmegaraja-portfolio.netlify.app/)
-
-📧 **Email:** karmegarajamarimuthu2006@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://karmegaraja-portfolio.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
+
+<p align="center">
+  💡 Open to learning, collaboration and opportunities in Python Development and AI Engineering.
+</p>
+
+<p align="center">
+  **Code • Learn • Innovate • Grow**
+</p>
 
 ## 💡 My Philosophy
 
