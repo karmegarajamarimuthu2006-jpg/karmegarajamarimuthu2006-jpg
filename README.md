@@ -90,23 +90,7 @@ My goal is to combine my Python development foundation with AI technologies to b
 - Gemini
 
 ---
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=karmegarajamarimuthu2006-jpg&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=karmegarajamarimuthu2006-jpg&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
-## 💻 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karmegarajamarimuthu2006-jpg&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
 
 ## 🤖 My AI Engineering Journey
 
