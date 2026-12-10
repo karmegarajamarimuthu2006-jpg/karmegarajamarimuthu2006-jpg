@@ -133,7 +133,7 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 - Implemented student profile management and database operations.
 - Designed user-friendly interfaces for academic data management.
 
-**Source Code:** Coming Soon
+🔗 [View Source Code](https://github.com/karmegarajamarimuthu2006-jpg/AI-Resume-Screening)
 
 ---
 
