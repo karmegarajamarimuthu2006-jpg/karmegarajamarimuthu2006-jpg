@@ -111,8 +111,9 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 - Supports 33 predefined developer roles across Junior, Mid-Level, and Senior experience tiers.
 - Provides cross-role candidate matching, duplicate detection, and role recommendations.
 - Enables natural-language talent search, screening summaries, and CSV export.
+🔗 [View Source Code](https://github.com/karmegarajamarimuthu2006-jpg/AI-Resume-Screening)
 
-**Source Code:** Coming Soon
+
 
 ### 3. Exam Hall Management System
 
@@ -133,7 +134,7 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 - Implemented student profile management and database operations.
 - Designed user-friendly interfaces for academic data management.
 
-🔗 [View Source Code](https://github.com/karmegarajamarimuthu2006-jpg/AI-Resume-Screening)
+**Source Code:** Coming Soon
 
 ---
 
