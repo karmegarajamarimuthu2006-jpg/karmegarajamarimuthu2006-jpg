@@ -1,5 +1,5 @@
 <div align="center">
-&#x20; \<img src="github-banner.jpg" width="100%" alt="M. Karmegaraja - Python Developer and Aspiring AI Engineer">
+&#x20; <img src="github-banner.jpg" width="100%" alt="M. Karmegaraja - Python Developer and Aspiring AI Engineer">
 </div>
 
 <h1 align="center">Hi, I'm M. Karmegaraja 👋\</h1>
@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-&#x20; \<a href="[https://karmegaraja-portfolio.netlify.app/](https://karmegaraja-portfolio.netlify.app/)">Portfolio\</a> •
-&#x20; \<a href="[https://github.com/karmegarajamarimuthu2006-jpg](https://github.com/karmegarajamarimuthu2006-jpg)">GitHub\</a>
+&#x20; <a href="[https://karmegaraja-portfolio.netlify.app/](https://karmegaraja-portfolio.netlify.app/)">Portfolio\</a> •
+&#x20; <a href="[https://github.com/karmegarajamarimuthu2006-jpg](https://github.com/karmegarajamarimuthu2006-jpg)">GitHub\</a>
 </p>
 
 ---
@@ -35,9 +35,9 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 ### Programming Languages
 
 <p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java">
-&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP">
+&#x20; <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
+&#x20; <img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java">
+&#x20; <img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP">
 </p>
 
 ### Backend & Frameworks
