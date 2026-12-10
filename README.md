@@ -1,19 +1,17 @@
-<div align="center">
-&#x20; <img src="github-banner.jpg" width="100%" alt="M. Karmegaraja - Python Developer and Aspiring AI Engineer">
-</div>
+&#x20;\<div align="center">
+&#x20; \<img src="github-banner.jpg" width="100%" alt="M. Karmegaraja - Python Developer and Aspiring AI Engineer">
+\</div>
 
-<h1 align="center">Hi, I'm M. Karmegaraja 👋\</h1>
+\<h1 align="center">Hi, I'm M. Karmegaraja 👋\</h1>
 
-<h3 align="center">Python Developer | Aspiring AI Engineer\</h3>
+\<h3 align="center">Python Developer | Aspiring AI Engineer\</h3>
 
-<p align="center">
-&#x20; B.Sc. Computer Science Graduate | 2026
-</p>
+\<p align="center">B.Sc. Computer Science Graduate | 2026\</p>
 
-<p align="center">
-&#x20; <a href="[https://karmegaraja-portfolio.netlify.app/](https://karmegaraja-portfolio.netlify.app/)">Portfolio\</a> •
-&#x20; <a href="[https://github.com/karmegarajamarimuthu2006-jpg](https://github.com/karmegarajamarimuthu2006-jpg)">GitHub\</a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://karmegaraja-portfolio.netlify.app/](https://karmegaraja-portfolio.netlify.app/)">Portfolio\</a> •
+&#x20; \<a href="[https://github.com/karmegarajamarimuthu2006-jpg](https://github.com/karmegarajamarimuthu2006-jpg)">GitHub\</a>
+\</p>
 
 ---
 
@@ -34,18 +32,18 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 
 ### Programming Languages
 
-<p>
-&#x20; <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-&#x20; <img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java">
-&#x20; <img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP">
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java">
+&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP">
+\</p>
 
 ### Backend & Frameworks
 
-<p>
+\<p>
 &#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django">
 &#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">
-</p>
+\</p>
 
 - REST API fundamentals
 - CRUD operations
@@ -54,16 +52,18 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 
 ### Frontend Development
 
-<p>
+\<p>
 &#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
 &#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
 &#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
 &#x20; \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" alt="Bootstrap">
-</p>
+\</p>
 
 ### Database Management
 
-<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL">
+\</p>
 
 - SQL queries and joins
 - Database design and normalization
@@ -72,11 +72,11 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 
 ### Tools & AI Technologies
 
-<p>
+\<p>
 &#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git">
 &#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
 &#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code">
-</p>
+\</p>
 
 - Prompt Engineering
 - ChatGPT, Claude, and Gemini
@@ -98,7 +98,7 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 - Designed a normalized MySQL database with four tables using SQLAlchemy.
 - Developed interactive Plotly dashboards for phone comparisons and executive insights.
 
-🔗 [**View Source Code**](https://github.com/karmegarajamarimuthu2006-jpg/CustomerReviewAnalysis-)
+🔗 [View Source Code](https://github.com/karmegarajamarimuthu2006-jpg/CustomerReviewAnalysis-)
 
 ### 2. AI-Powered HR Command Center
 
@@ -122,7 +122,7 @@ I'm a 2026 Computer Science graduate with a foundation in Python programming, ba
 - Designed administrative and staff management functionalities.
 - Worked on database management and allocation logic.
 
-🔗 [**View Source Code**](https://github.com/karmegarajamarimuthu2006-jpg/Examhall)
+🔗 [View Source Code](https://github.com/karmegarajamarimuthu2006-jpg/Examhall)
 
 ### 4. Student Academic Profile Management System
 
@@ -194,17 +194,26 @@ K.R. College of Arts and Science, Kovilpatti
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://ghchart.rshah.org/409ba5/karmegarajamarimuthu2006-jpg](https://ghchart.rshah.org/409ba5/karmegarajamarimuthu2006-jpg)" width="100%" alt="GitHub Contribution Graph"> \</p>
+\<p align="center">
+&#x20; \<img src="[https://ghchart.rshah.org/409ba5/karmegarajamarimuthu2006-jpg](https://ghchart.rshah.org/409ba5/karmegarajamarimuthu2006-jpg)" width="100%" alt="GitHub Contribution Graph">
+\</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/karmegarajamarimuthu2006-jpg](https://github.com/karmegarajamarimuthu2006-jpg)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<a href="[https://karmegaraja-portfolio.netlify.app/](https://karmegaraja-portfolio.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio">   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/karmegarajamarimuthu2006-jpg](https://github.com/karmegarajamarimuthu2006-jpg)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub">
+&#x20; \</a>
+&#x20; \<a href="[https://karmegaraja-portfolio.netlify.app/](https://karmegaraja-portfolio.netlify.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio">
+&#x20; \</a>
+\</p>
 
----
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=karmegarajamarimuthu2006-jpg&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=karmegarajamarimuthu2006-jpg\&label=PROFILE+VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile Views"> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=karmegarajamarimuthu2006-jpg&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=karmegarajamarimuthu2006-jpg\&label=PROFILE+VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile Views">
+\</p>
 
 \<h3 align="center">💡 Learn Continuously. Build Practically. Innovate with AI.\</h3>
 
