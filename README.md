@@ -1,6 +1,6 @@
-&#x20;\<div align="center">
+<div align="center">
 &#x20; \<img src="github-banner.jpg" width="100%" alt="M. Karmegaraja - Python Developer and Aspiring AI Engineer">
-\</div>
+</div>
 
 \<h1 align="center">Hi, I'm M. Karmegaraja 👋\</h1>
 
